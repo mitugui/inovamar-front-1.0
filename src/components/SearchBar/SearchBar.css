@@ -29,7 +29,7 @@
 .search-button {
   height: 50px;
   font-size: 1em;
-  background-color: var(--background-color-primary);
+  background-color: var(--color-search-button);
   border: none;
   margin: 0;
 }

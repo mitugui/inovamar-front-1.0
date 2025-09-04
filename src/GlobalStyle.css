@@ -24,13 +24,14 @@ body,
   --color-gray-primary: #3a3e43;
   --color-gray-primary-disabled: #a1a1a1;
   --color-gray-secondary: #eeeeee;
-  --background-color-primary: #c4c4c426;
+  --background-color-primary: #f6f6f6;
   --background-color-modal: #f7f6f7;
   --background-color-modal-overlay: rgba(0, 0, 0, 0.5);
   --color-card-badge: #5f5f5f;
   --color-yellow: #deb111;
   --color-yellow-hover: #efc633;
   --color-dark-green: #0D656A;
+  --color-search-button: #eeeeee;
 
   --color-primary-blue: #2563eb;
   --color-primary-blue-hover: #1d4ed8;

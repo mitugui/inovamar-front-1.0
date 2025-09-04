@@ -1,5 +1,5 @@
 .footer-bottom {
-  border-top: 2px solid var(--color-dark-green);
+  border-top: 2px solid var(--background-color-primary);
   padding: 20px 30px;
   text-align: center;
   font-size: 0.8rem;
