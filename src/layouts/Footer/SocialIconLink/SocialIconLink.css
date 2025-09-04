@@ -1,15 +1,11 @@
 .social-icon-anchor {
-  color: var(--color-gray-primary);
-  font-size: 1.7rem;
-  background-color: var(--color-footer-icon-background);
+  color: var(--color-white);
+  font-size: 1.4rem;
+  background-color: var(--color-dark-green);
   display: flex;
   border-radius: 100%;
   width: 40px;
   height: 40px;
   align-items: center;
   justify-content: center;
-}
-
-.social-icon-anchor:visited {
-  color: var(--color-gray-primary);
 }
