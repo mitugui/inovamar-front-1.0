@@ -32,7 +32,7 @@ const Home = () => {
     const fetchCalls = async () => {
       try {
         const response = await fetch(
-          `http://localhost:5000/calls?page=${page}&per_page=${perPage}`,
+          `api/calls?page=${page}&per_page=${perPage}`,
         );
         if (!response.ok) throw new Error('Erro de rede');
         const data = await response.json();
