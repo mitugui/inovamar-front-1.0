@@ -1,7 +1,8 @@
 .footer-bottom {
-  border-top: 2px solid var(--color-footer-border);
+  border-top: 2px solid var(--background-color-primary);
   padding: 20px 30px;
   text-align: center;
   font-size: 0.8rem;
   color: var(--color-footer-bottom-text);
+  background-color: var(--color-primary);
 }

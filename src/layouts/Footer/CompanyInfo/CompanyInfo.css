@@ -1,10 +1,10 @@
 .company-info {
   width: 100%;
-  border-top: 2px solid var(--color-footer-border);
   padding: 30px;
   display: flex;
   flex-direction: column;
   gap: 30px;
+  background-color: var(--color-primary);
 }
 
 .company-info-header {
@@ -15,7 +15,8 @@
 }
 
 .footer-logo {
-  width: 150px;
+  margin: 20px 0;
+  width: 8rem;
 }
 
 .social-media {
@@ -31,9 +32,9 @@
 }
 
 .footer-title {
-  font-size: 0.9rem;
+  font-size: 1.2rem;
   font-weight: bold;
-  color: var(--color-footer-title);
+  color: var(--color-footer-text);
 }
 
 .company-details-about {

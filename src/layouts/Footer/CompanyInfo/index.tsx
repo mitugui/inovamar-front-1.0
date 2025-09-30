@@ -1,6 +1,6 @@
 import SocialIconLink from '../SocialIconLink';
 import './CompanyInfo.css';
-import logo from '../../../assets/inovamar/logo.png';
+import logo from '../../../assets/inovamar/logo_white.svg';
 import {
   socialIconLinks,
   companyName,
