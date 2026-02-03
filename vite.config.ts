@@ -14,6 +14,6 @@ export default defineConfig({
           rewrite: (path) => path.replace(/^\/api/, ''),
         }
       },
-    allowedHosts: ['inovamar.tecnomaub.site']
+    allowedHosts: ['inovamar.incubadoraifpr.com.br']
   }
 });
